@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Velora Time</title>
+  <meta name="description" content="Learn about Velora Time — our story, philosophy, and commitment to luxury watchmaking." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⌚</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-brand">Velora<span> Time</span></span>
+        <span class="nav-logo-tagline">Swiss Luxury</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="products.html" class="nav-link">Collection</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="cartBtn" title="Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge" style="display:none">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="nav-link mobile-nav-link">Home</a>
+    <a href="products.html" class="nav-link mobile-nav-link">Collection</a>
+    <a href="about.html" class="nav-link mobile-nav-link active">About</a>
+    <a href="contact.html" class="nav-link mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <div class="about-hero-section">
+    <div class="about-hero-bg"></div>
+    <div class="container" style="position:relative;z-index:1;text-align:center">
+      <span class="section-tag">Our Story</span>
+      <h1 class="hero-title" style="font-size:clamp(2.5rem,6vw,5.5rem);animation:fadeInUp 0.8s ease both">
+        Time Is an <em>Art</em>
+      </h1>
+      <p style="max-width:560px;margin:1.5rem auto 2.5rem;color:var(--text-muted);font-size:1.05rem;line-height:1.9;animation:fadeInUp 0.8s 0.2s ease both">
+        Velora Time was born from the belief that every second deserves to be beautiful. We are not just a watch brand — we are storytellers wearing time on our wrists.
+      </p>
+      <div style="animation:fadeInUp 0.8s 0.3s ease both">
+        <a href="products.html" class="btn btn-gold btn-lg">Explore Collection</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- VISION & MISSION -->
+  <section style="padding:6rem 0;background:var(--dark)">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal-left">
+          <img src="https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=700&q=80"
+            alt="Velora Watchmaking" class="about-img-main"
+            onerror="this.src='https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=700&q=60'" />
+        </div>
+        <div class="reveal-right">
+          <div class="about-eyebrow">Our Philosophy</div>
+          <h2 class="about-title">Where <span class="gold">Precision</span> Meets Passion</h2>
+          <p class="about-text">Founded in 2018 by horological enthusiasts, Velora Time set out to democratize luxury — to make world-class craftsmanship accessible to those who truly appreciate it.</p>
+          <p class="about-text">We work directly with Swiss movement manufacturers, source the finest Sapphire crystal and stainless steel, and hand-finish every piece before it reaches your wrist. No shortcuts. No compromises.</p>
+          <p class="about-text">Every Velora watch is backed by our lifetime service guarantee and comes in bespoke luxury packaging that makes gifting as extraordinary as the watch itself.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section style="padding:5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center">
+        <div class="reveal">
+          <div class="about-stat-number" data-count="8">0</div>
+          <div class="about-stat-label">Years of Excellence</div>
+        </div>
+        <div class="reveal">
+          <div class="about-stat-number" data-count="500">0</div>
+          <div class="about-stat-label">Timepieces Crafted</div>
+        </div>
+        <div class="reveal">
+          <div class="about-stat-number" data-count="8000">0</div>
+          <div class="about-stat-label">Happy Clients</div>
+        </div>
+        <div class="reveal">
+          <div class="about-stat-number" data-count="15">0</div>
+          <div class="about-stat-label">Collections</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="about-timeline" style="padding:6rem 0">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Journey</span>
+        <h2 class="section-title">The Velora <span class="gold">Story</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2018</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-title">The Beginning</div>
+            <div class="timeline-desc">Velora Time was founded in Mumbai by two watch enthusiasts with a singular vision: bring heirloom-quality timepieces to the Indian luxury market.</div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2019</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-title">First Collection</div>
+            <div class="timeline-desc">Our debut Noir collection sold out within weeks, establishing Velora as a force in the Indian luxury watch market.</div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2021</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-title">Swiss Partnership</div>
+            <div class="timeline-desc">We forged an exclusive partnership with Swiss movement manufacturers, elevating the mechanical precision of every Velora timepiece.</div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2023</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-title">10,000 Watches Sold</div>
+            <div class="timeline-desc">A major milestone — 10,000 Velora watches finding new homes on wrists across India and the world.</div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2026</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-title">New Horizons</div>
+            <div class="timeline-desc">Launching our most ambitious collection yet, Velora looks to the future with unwavering commitment to the art of timekeeping.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section style="padding:5rem 0;background:var(--dark)">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">The Team</span>
+        <h2 class="section-title">The Minds Behind <span class="gold">Velora</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem">
+        <div class="testimonial-card reveal" style="text-align:center">
+          <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--black);font-weight:700">AK</div>
+          <div style="font-family:var(--font-serif);font-size:1.2rem;color:#fff;margin-bottom:0.3rem">Aryan Kapoor</div>
+          <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem">Co-Founder & CEO</div>
+          <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.8">Watch enthusiast with 15 years in the luxury industry. Drives Velora's vision and creative direction.</p>
+        </div>
+        <div class="testimonial-card reveal" style="text-align:center">
+          <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--black);font-weight:700">NS</div>
+          <div style="font-family:var(--font-serif);font-size:1.2rem;color:#fff;margin-bottom:0.3rem">Nisha Singh</div>
+          <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem">Co-Founder & Design Head</div>
+          <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.8">Trained in Geneva, Nisha brings Swiss precision and Indian sensibility to every Velora design.</p>
+        </div>
+        <div class="testimonial-card reveal" style="text-align:center">
+          <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--black);font-weight:700">RM</div>
+          <div style="font-family:var(--font-serif);font-size:1.2rem;color:#fff;margin-bottom:0.3rem">Raj Mehta</div>
+          <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem">Master Watchmaker</div>
+          <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.8">Third-generation watchmaker with over 25 years of experience assembling fine mechanical movements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="newsletter-section" style="padding:5rem 0">
+    <div class="container">
+      <div class="newsletter-inner reveal" style="text-align:center">
+        <span class="section-tag">Ready to Begin?</span>
+        <h2 class="section-title">Find Your <span class="gold">Timepiece</span></h2>
+        <p class="section-desc">Explore our collection and discover a watch that tells your story.</p>
+        <div style="margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+          <a href="products.html" class="btn btn-gold btn-lg">Shop Now</a>
+          <a href="contact.html" class="btn btn-ghost btn-lg">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:1rem">
+        <p>© 2026 Velora Time. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="drawerOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <span class="cart-drawer-title">Your Cart</span>
+      <button class="drawer-close" onclick="closeCartDrawer()">✕</button>
+    </div>
+    <div class="cart-drawer-body" id="cartDrawerBody"></div>
+    <div class="cart-drawer-footer">
+      <div class="drawer-total"><span>Total</span><span id="drawerTotal">₹0</span></div>
+      <button class="btn btn-whatsapp btn-full" onclick="whatsAppCartOrder()" style="margin-bottom:0.8rem">Order via WhatsApp</button>
+      <a href="cart.html" class="btn btn-ghost btn-full">View Full Cart</a>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
